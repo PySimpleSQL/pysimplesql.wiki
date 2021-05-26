@@ -8,7 +8,7 @@ select a mood for the day.
 ***DISCLAIMER***: While the names are similar, PySimpleGUI and **pysimplesql** have no affiliation.  The **pysimplesql** 
 project was inspired by PySimpleGUI however, and strives for the same ease-of-use!
 
-##Lets get started!
+## Lets get started!
 First, lets make sure we have both PySimpleGUI and pysimplesql installed:
 ```python
 pip install PySimpleGUI
